@@ -7,6 +7,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [6.0.3] - 2026-12-11
+
+### Changed
+
+- `ArturRios.Util` updated from 2.3.1 to 2.3.2 and `Google.Apis.Auth` from 1.78.0 to 1.79.0.
+
 ### Security
 
 - `ArturRios.Jwt` updated from 1.5.0 to 1.5.1, which requires the patched `Microsoft.Bcl.Cryptography` 10.0.16. With
@@ -291,7 +297,8 @@ just a compile fix.
 - XML documentation across the public API. The configuration and client types live in the
   `ArturRios.Util.WebApi.Configuration` and `ArturRios.Util.WebApi.Client` namespaces.
 
-[Unreleased]: https://github.com/artur-rios/dotnet-webapi-util/compare/6.0.2...HEAD
+[Unreleased]: https://github.com/artur-rios/dotnet-webapi-util/compare/6.0.3...HEAD
+[6.0.3]: https://github.com/artur-rios/dotnet-webapi-util/compare/6.0.2...6.0.3
 [6.0.2]: https://github.com/artur-rios/dotnet-webapi-util/compare/6.0.1...6.0.2
 [6.0.1]: https://github.com/artur-rios/dotnet-webapi-util/compare/6.0.0...6.0.1
 [6.0.0]: https://github.com/artur-rios/dotnet-webapi-util/compare/5.2.0...6.0.0
