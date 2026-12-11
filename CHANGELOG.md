@@ -7,6 +7,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Security
+
+- `ArturRios.Jwt` updated from 1.5.0 to 1.5.1, which requires the patched `Microsoft.Bcl.Cryptography` 10.0.16. With
+  1.5.0 every project using this package resolved 10.0.2, which has a high severity vulnerability
+  (GHSA-jhxf-6qff-p2jg), and NuGet's audit reported `NU1903` for it.
+
 ## [6.0.2] - 2026-11-19
 
 ### Changed
